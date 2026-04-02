@@ -6,13 +6,10 @@
 // Não mexa no arquivo index.test.js.
 
 // 1. Importe as funções nomeadas de './utils/matematica.js'
-//    Funções: somar, subtrair, multiplicar, dividir
-//    Sintaxe: import { func1, func2 } from './caminho.js'
 
 // escreva o import aqui
 
 // 2. Importe a função default de './utils/texto.js'
-//    Sintaxe: import nomeDaFuncao from './caminho.js'
 
 // escreva o import aqui
 
